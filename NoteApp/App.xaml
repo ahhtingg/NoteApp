@@ -23,7 +23,7 @@
 
             <!-- 卡片样式：用 Border（.NET 9 推荐） -->
             <Style x:Key="CardBorder" TargetType="Border">
-                <Setter Property="BackgroundColor" Value="{AppThemeBinding Light=#FFFFFF, Dark=#1E1E1E}"/>
+                <Setter Property="BackgroundColor" Value="{AppThemeBinding Light=#FFA500, Dark=#1E1E1E}"/>
                 <Setter Property="StrokeShape">
                     <Setter.Value>
                         <RoundRectangle CornerRadius="16"/>
