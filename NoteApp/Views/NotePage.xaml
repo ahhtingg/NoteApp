@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="NoteApp.Views.NotePage"
              xmlns:models="clr-namespace:NoteApp.Models"
-             Title="NotePage"
-             x:DataType="models:NoteApp">
+             x:DataType="models:NoteApp"
+             BackgroundColor="#E0FFF4"
+             Shell.BackgroundColor="White">
 
     <VerticalStackLayout Spacing="10" Margin="5">
         <Editor x:Name="TextEditor"
@@ -14,10 +14,20 @@
 
         <Grid ColumnDefinitions='*,*' ColumnSpacing="4">
             <Button Text="Save"
+                    BackgroundColor="#FF9800"
+                    TextColor="black"
+                    CornerRadius="10"
+                    HeightRequest="50"
                     Clicked="SaveButtonClicked"/>
+
             <Button Grid.Column="1"
                     Text="Delete"
-                    Clicked="DeleteButtonClicked"/>
+                    BackgroundColor="#F44336"
+                    TextColor="black"
+                    CornerRadius="10"
+                    HeightRequest="50"
+                    Clicked="DeleteButtonClick\ed"/>
+
         </Grid>
     </VerticalStackLayout>
 </ContentPage>
